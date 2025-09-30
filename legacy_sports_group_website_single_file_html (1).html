@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Legacy Sports Group — Official</title>
+  <meta name="description" content="Legacy Sports Group — Building Champions, Creating Legacies. Shop hoodies, shirts and caps." />
+  <style>
+    :root{
+      --navy:#0A1D37;
+      --gold:#D4AF37;
+      --muted:#f6f7fb;
+      --card:#ffffff;
+      --glass: rgba(10,29,55,0.06);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--muted),#fff);color:var(--navy)}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;gap:20px}
+    .logo{display:flex;flex-direction:column}
+    .brand{font-weight:800;font-size:34px;letter-spacing:1px}
+    .slogan{color:var(--navy);opacity:.8;font-size:13px}
+    nav{margin-left:auto}
+    nav a{margin-left:16px;text-decoration:none;color:var(--navy);font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:center}
+    .hero-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 8px 30px rgba(10,29,55,0.06)}
+    .hero h1{font-size:40px;margin:0 0 8px}
+    .hero p{margin:0 0 18px;color:rgba(10,29,55,0.8);line-height:1.4}
+    .cta{display:inline-block;background:var(--navy);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    /* Shop */
+    .shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-top:24px}
+    .product{background:white;border-radius:12px;padding:14px;box-shadow:0 8px 24px rgba(10,29,55,0.05);display:flex;flex-direction:column;gap:12px}
+    .product .media{height:160px;border-radius:8px;background:linear-gradient(180deg,var(--glass),transparent);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy)}
+    .product h3{margin:0;font-size:18px}
+    .price{font-weight:800;color:var(--navy)}
+    .opts{display:flex;gap:8px;flex-wrap:wrap}
+    select,input[type=number]{padding:8px;border-radius:8px;border:1px solid #e8e9ee}
+    .btn{background:var(--gold);border:none;color:var(--navy);padding:10px 12px;border-radius:10px;font-weight:800;cursor:pointer}
+
+    /* Cart */
+    .cart{position:fixed;right:24px;top:100px;width:360px;background:linear-gradient(180deg,#fff,#fbfbff);border-radius:16px;padding:18px;box-shadow:0 20px 40px rgba(10,29,55,0.12)}
+    .cart h4{margin:0 0 10px}
+    .cart-list{display:flex;flex-direction:column;gap:10px;max-height:380px;overflow:auto;padding-right:6px}
+    .cart-item{display:flex;gap:12px;align-items:center}
+    .cart-item .thumb{width:56px;height:56px;border-radius:8px;background:var(--glass);display:flex;align-items:center;justify-content:center}
+    .small{font-size:13px;color:#344861}
+    .checkout{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .checkout .total{font-weight:900}
+    .checkout button{background:var(--navy);color:white;padding:10px 12px;border-radius:10px;border:none;cursor:pointer}
+
+    footer{margin-top:56px;padding-top:28px;border-top:1px solid #eef2f6;color:#41526a}
+
+    /* Responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .cart{position:static;width:auto;margin-top:18px}
+    }
+
+    /* Tiny utility */
+    .muted{color:#667b94}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="brand">LEGACY SPORTS GROUP</div>
+        <div class="slogan">Building Champions • Creating Legacies</div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1>We build champions and shape futures</h1>
+          <p>Legacy Sports Group trains athletes with world-class coaching, leadership development, and community programs. Join our foundation to learn, grow and leave a lasting legacy.</p>
+          <a class="cta" href="#shop">Shop Merch • Support Programs</a>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <div style="background:var(--navy);color:white;padding:10px 12px;border-radius:12px;font-weight:800">Programs</div>
+            <div style="background:var(--gold);color:var(--navy);padding:10px 12px;border-radius:12px;font-weight:800">Merch</div>
+            <div style="background:#eef2f6;padding:10px 12px;border-radius:12px;font-weight:700;color:var(--navy)">Events</div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h3 style="margin-top:0">Quick Support</h3>
+          <p class="small">Want to partner or sponsor? Reach out and help us expand our community work and athlete support programs.</p>
+          <a class="cta" href="#contact" style="display:inline-block;margin-top:8px;background:var(--gold);color:var(--navy)">Contact Us</a>
+          <div style="margin-top:12px;font-size:13px;color:#435269">Free local pickup available for merch. Shipping calculated at checkout.</div>
+        </aside>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" style="margin-top:28px">
+        <div class="hero-card">
+          <h2 style="margin-top:0">About Us</h2>
+          <p class="muted">Legacy Sports Group is a community-driven foundation focused on youth athlete development, events, and social impact. We run after-school programs, coaching clinics and tournaments across our region.</p>
+        </div>
+      </section>
+
+      <!-- SHOP -->
+      <section id="shop" style="margin-top:22px">
+        <h2 style="margin-bottom:8px">Merchandise</h2>
+        <p class="muted">Support the foundation by buying official Legacy Sports Group merchandise. Choose size, color and quantity — proceeds help fund our programs.</p>
+        <div class="shop-grid" id="products"></div>
+      </section>
+
+      <footer id="contact">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+          <div>
+            <strong>Legacy Sports Group</strong>
+            <div class="muted">Building Champions, Creating Legacies</div>
+            <div style="margin-top:6px" class="muted">Email: info@legacysports.org</div>
+          </div>
+          <div>
+            <div class="muted">Follow us</div>
+            <div style="margin-top:8px;display:flex;gap:8px"><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Twitter</a></div>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <!-- CART -->
+  <aside class="cart" id="cart">
+    <h4>Your Cart</h4>
+    <div class="cart-list" id="cart-items">
+      <div class="muted">Your cart is empty</div>
+    </div>
+    <div class="checkout">
+      <div class="small">Total: <span class="total" id="cart-total">R0.00</span></div>
+      <button id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <script>
+    // ===== SAMPLE PRODUCTS =====
+    const PRODUCTS = [
+      {id:'hoodie-001',title:'Legacy Hoodie',type:'Hoodie',price:650,colors:['Navy','Black','Grey'],sizes:['S','M','L','XL'],img:'HOODIE'},
+      {id:'shirt-001',title:'Legacy Tee',type:'T-Shirt',price:280,colors:['White','Navy','Gold'],sizes:['S','M','L','XL'],img:'TEE'},
+      {id:'cap-001',title:'Legacy Cap',type:'Cap',price:220,colors:['Navy','Gold'],sizes:['One Size'],img:'CAP'}
+    ];
+
+    // Simple cart state
+    const CART = {items:[]};
+
+    // Utilities
+    function formatCurrency(v){return 'R' + Number(v).toLocaleString('en-ZA',{minimumFractionDigits:2})}
+    function findCartItemIndex(id, color, size){return CART.items.findIndex(i=>i.id===id && i.color===color && i.size===size)}
+
+    // Render products
+    const productsEl = document.getElementById('products');
+    PRODUCTS.forEach(p=>{
+      const el = document.createElement('div');el.className='product';
+      el.innerHTML = `
+        <div class='media'>${p.img}</div>
+        <div style='display:flex;justify-content:space-between;align-items:center'><h3>${p.title}</h3><div class='price'>${formatCurrency(p.price)}</div></div>
+        <div class='small muted'>${p.type}</div>
+        <div class='opts'>
+          <select data-role='color'>${p.colors.map(c=>`<option value='${c}'>${c}</option>`).join('')}</select>
+          <select data-role='size'>${p.sizes.map(s=>`<option value='${s}'>${s}</option>`).join('')}</select>
+          <input data-role='qty' type='number' value='1' min='1' style='width:80px'>
+        </div>
+        <div style='display:flex;gap:8px;justify-content:space-between;align-items:center'>
+          <button class='btn' data-add='${p.id}'>Add to Cart</button>
+          <button style='background:transparent;border:1px dashed #e2e6ef;padding:8px;border-radius:8px' onclick="alert('Quick view: '+\'${p.title}\')">Quick View</button>
+        </div>
+      `;
+      productsEl.appendChild(el);
+    });
+
+    // Add to cart handler
+    document.addEventListener('click',e=>{
+      const btn = e.target.closest('[data-add]');
+      if(!btn) return;
+      const id = btn.getAttribute('data-add');
+      const product = PRODUCTS.find(p=>p.id===id);
+      const card = btn.closest('.product');
+      const color = card.querySelector('[data-role=color]').value;
+      const size = card.querySelector('[data-role=size]').value;
+      const qty = Number(card.querySelector('[data-role=qty]').value) || 1;
+      const idx = findCartItemIndex(id,color,size);
+      if(idx>-1){ CART.items[idx].qty += qty; } else { CART.items.push({id:product.id,title:product.title,price:product.price,color,size,qty}); }
+      renderCart();
+    });
+
+    function renderCart(){
+      const list = document.getElementById('cart-items');
+      list.innerHTML = '';
+      if(CART.items.length===0){ list.innerHTML = '<div class="muted">Your cart is empty</div>'; document.getElementById('cart-total').textContent = 'R0.00'; return; }
+      let total=0;
+      CART.items.forEach((it, i)=>{
+        total += it.price*it.qty;
+        const node = document.createElement('div');node.className='cart-item';
+        node.innerHTML = `
+          <div class='thumb'>${it.title.split(' ')[0]}</div>
+          <div style='flex:1'>
+            <div style='font-weight:700'>${it.title}</div>
+            <div class='small'>${it.color} • ${it.size} • Qty: <strong>${it.qty}</strong></div>
+            <div class='small' style='margin-top:6px'>Price: ${formatCurrency(it.price)} • Sub: ${formatCurrency(it.price*it.qty)}</div>
+          </div>
+          <div style='display:flex;flex-direction:column;gap:6px;align-items:flex-end'>
+            <button style='background:transparent;border:none;color:var(--navy);font-weight:800;cursor:pointer' data-remove='${i}'>Remove</button>
+            <div style='display:flex;gap:6px'><button data-dec='${i}' style='padding:6px;border-radius:6px;border:1px solid #eef2f6'>-</button><button data-inc='${i}' style='padding:6px;border-radius:6px;border:1px solid #eef2f6'>+</button></div>
+          </div>
+        `;
+        list.appendChild(node);
+      });
+      document.getElementById('cart-total').textContent = formatCurrency(total);
+    }
+
+    // Cart interactions
+    document.getElementById('cart-items').addEventListener('click', e=>{
+      if(e.target.hasAttribute('data-remove')){
+        const idx = Number(e.target.getAttribute('data-remove')); CART.items.splice(idx,1); renderCart();
+      }
+      if(e.target.hasAttribute('data-dec')){
+        const idx=Number(e.target.getAttribute('data-dec')); if(CART.items[idx].qty>1) CART.items[idx].qty--; renderCart();
+      }
+      if(e.target.hasAttribute('data-inc')){
+        const idx=Number(e.target.getAttribute('data-inc')); CART.items[idx].qty++; renderCart();
+      }
+    });
+
+    // Checkout -> placeholder
+    document.getElementById('checkout-btn').addEventListener('click', ()=>{
+      if(CART.items.length===0){ alert('Your cart is empty'); return; }
+      // Simple checkout flow: collect contact & shipping info
+      const name = prompt('Enter your full name (for order):');
+      if(!name) return;
+      const email = prompt('Enter your email:');
+      if(!email) return;
+      const address = prompt('Enter shipping address (or type "pickup")');
+      if(!address) return;
+      // Here you would send the order to your backend or payment gateway.
+      alert('Thanks '+name+"! Your order has been placed (demo). Total: "+document.getElementById('cart-total').textContent);
+      // Clear cart
+      CART.items = [];
+      renderCart();
+    });
+
+    // Small improvement: handle remove/inc/dec buttons created dynamically
+    document.addEventListener('click', e=>{
+      if(e.target.hasAttribute('data-remove')||e.target.hasAttribute('data-dec')||e.target.hasAttribute('data-inc')){
+        // handled by cart-items listener
+      }
+    });
+
+    // Initial render
+    renderCart();
+
+    // Optional: allow editing PRODUCTS from console for customization
+    window.PRODUCTS = PRODUCTS; window.CART = CART; window.renderCart = renderCart;
+  </script>
+
+  <!-- USAGE NOTES -->
+  <!--
+    How to use this single-file website:
+    1) Copy the entire contents to a file named `index.html`.
+    2) Open it in your browser to preview (double-click file or drag into browser).
+    3) To make the site live: upload `index.html` to GitHub Pages, Netlify (drag & drop), or Vercel.
+       - GitHub Pages: create a repo, push this file to main branch, enable Pages in repo settings.
+       - Netlify: drag-and-drop `index.html` on app.netlify.com/drop to publish instantly.
+    4) To accept real payments: connect a payment provider (Stripe/PayFast) and build a server endpoint to create orders and process payments.
+
+    If you'd like, I can:
+      • Convert this into a React component for easier customization.
+      • Generate a ready-to-deploy ZIP with assets and instructions.
+      • Give specific deploy steps for GitHub Pages or Netlify.
+  -->
+</body>
+</html>
